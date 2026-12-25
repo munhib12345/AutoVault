@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | AutoVault</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body data-auth-page="true">
+
+    <header class="navbar" id="navbar">
+
+        <a href="index.html" class="logo">Auto<span>Vault</span></a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#featured">Browse Cars</a>
+            <a href="index.html#how-it-works">How It Works</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="login.html" class="sell-btn">Sell Your Car</a>
+        </div>
+
+    </header>
+
+    <main class="auth-page">
+
+        <div class="auth-card" id="profile-content">
+            <p class="grid-message">Loading your profile...</p>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2026 AutoVault. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

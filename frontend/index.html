@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AutoVault - buy and sell new and used cars across Pakistan.">
+
+    <title>AutoVault | Find Your Perfect Car</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+
+        <a href="#home" class="logo">Auto<span>Vault</span></a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#featured">Browse Cars</a>
+            <a href="#how-it-works">How It Works</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="#" class="login-btn">Login</a>
+            <a href="#" class="sell-btn">Sell Your Car</a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-glow"></div>
+
+        <div class="hero-grid">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">YOUR NEXT DRIVE STARTS HERE</p>
+
+                <h1>
+                    Find Your Perfect
+                    <span>Drive.</span>
+                </h1>
+
+                <p class="hero-text">
+                    Discover, compare and buy your dream car.
+                    Your trusted destination for buying and selling
+                    cars across Pakistan.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#featured" class="hero-btn">Explore Cars</a>
+                    <a href="#how-it-works" class="hero-link">How it works</a>
+                </div>
+
+                <ul class="hero-badges">
+                    <li>New &amp; Used</li>
+                    <li>Local &amp; Imported</li>
+                    <li>Cities across Pakistan</li>
+                </ul>
+
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+
+                <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#2b2b31"/>
+                            <stop offset="1" stop-color="#101012"/>
+                        </linearGradient>
+                        <radialGradient id="groundGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0" stop-color="#d4af37" stop-opacity="0.45"/>
+                            <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+                        </radialGradient>
+                        <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0" stop-color="#f1d675" stop-opacity="0.4"/>
+                            <stop offset="1" stop-color="#f1d675" stop-opacity="0"/>
+                        </linearGradient>
+                    </defs>
+
+                    <ellipse cx="322" cy="310" rx="290" ry="24" fill="url(#groundGlow)"/>
+
+                    <line class="road-line" x1="0" y1="314" x2="640" y2="314"
+                          stroke="#d4af37" stroke-opacity="0.4" stroke-width="3"
+                          stroke-dasharray="26 22"/>
+
+                    <g stroke="#d4af37" stroke-width="3" stroke-linecap="round">
+                        <line class="speed-line" x1="10" y1="190" x2="64" y2="190"/>
+                        <line class="speed-line" x1="0" y1="226" x2="50" y2="226"/>
+                        <line class="speed-line" x1="20" y1="258" x2="62" y2="258"/>
+                    </g>
+
+                    <g class="hero-car">
+
+                        <!-- Headlight beam -->
+                        <path d="M576 212 L640 188 L640 252 L576 228 Z" fill="url(#beam)"/>
+
+                        <!-- Body -->
+                        <path d="M70 262 L70 236 Q70 218 92 212 L150 200 Q190 142 252 130 L390 130 Q452 134 492 188 L550 200 Q576 206 576 232 L576 262 Z"
+                              fill="url(#carBody)" stroke="#d4af37" stroke-width="4" stroke-linejoin="round"/>
+
+                        <!-- Windows -->
+                        <path d="M214 192 Q238 152 274 148 L320 148 L320 192 Z"
+                              fill="#0b0b0c" stroke="#d4af37" stroke-width="3" stroke-opacity="0.8" stroke-linejoin="round"/>
+                        <path d="M336 148 L384 148 Q418 152 446 192 L336 192 Z"
+                              fill="#0b0b0c" stroke="#d4af37" stroke-width="3" stroke-opacity="0.8" stroke-linejoin="round"/>
+
+                        <!-- Door line, handles, body line -->
+                        <path d="M328 148 L328 252" stroke="#d4af37" stroke-opacity="0.5" stroke-width="2" fill="none"/>
+                        <line x1="296" y1="206" x2="312" y2="206" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="350" y1="206" x2="366" y2="206" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M92 238 L552 238" stroke="#d4af37" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+
+                        <!-- Lights -->
+                        <path d="M550 208 L574 212 L574 226 L550 222 Z" fill="#f1d675"/>
+                        <rect x="72" y="216" width="14" height="12" rx="3" fill="#d4af37" opacity="0.8"/>
+
+                        <!-- Rear wheel -->
+                        <circle cx="170" cy="262" r="44" fill="#0c0c0e" stroke="#d4af37" stroke-width="5"/>
+                        <g class="wheel" stroke="#d4af37" stroke-width="3" stroke-linecap="round">
+                            <circle cx="170" cy="262" r="26" fill="none" stroke-opacity="0.6"/>
+                            <line x1="170" y1="240" x2="170" y2="284"/>
+                            <line x1="148" y1="262" x2="192" y2="262"/>
+                            <line x1="154.4" y1="246.4" x2="185.6" y2="277.6"/>
+                            <line x1="185.6" y1="246.4" x2="154.4" y2="277.6"/>
+                        </g>
+                        <circle cx="170" cy="262" r="8" fill="#d4af37"/>
+
+                        <!-- Front wheel -->
+                        <circle cx="462" cy="262" r="44" fill="#0c0c0e" stroke="#d4af37" stroke-width="5"/>
+                        <g class="wheel" stroke="#d4af37" stroke-width="3" stroke-linecap="round">
+                            <circle cx="462" cy="262" r="26" fill="none" stroke-opacity="0.6"/>
+                            <line x1="462" y1="240" x2="462" y2="284"/>
+                            <line x1="440" y1="262" x2="484" y2="262"/>
+                            <line x1="446.4" y1="246.4" x2="477.6" y2="277.6"/>
+                            <line x1="477.6" y1="246.4" x2="446.4" y2="277.6"/>
+                        </g>
+                        <circle cx="462" cy="262" r="8" fill="#d4af37"/>
+
+                    </g>
+                </svg>
+
+                <span class="art-chip chip-1">Message sellers directly</span>
+                <span class="art-chip chip-2">Save your favourites</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH SECTION -->
+    <section class="search-section">
+
+        <div class="search-container">
+
+            <div class="search-heading">
+                <h2>Find Your Car</h2>
+                <p>Explore available cars across Pakistan.</p>
+            </div>
+
+            <div class="search-fields">
+
+                <input
+                    type="search"
+                    id="keyword-filter"
+                    class="keyword-input"
+                    placeholder="Search by car name, brand or model (e.g. Civic)"
+                    maxlength="60"
+                >
+
+                <select id="brand-filter">
+                    <option value="">All Brands</option>
+                    <option value="Toyota">Toyota</option>
+                    <option value="Honda">Honda</option>
+                    <option value="Suzuki">Suzuki</option>
+                    <option value="Kia">Kia</option>
+                    <option value="Hyundai">Hyundai</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Mercedes-Benz">Mercedes-Benz</option>
+                </select>
+
+                <select id="condition-filter">
+                    <option value="">All Conditions</option>
+                    <option value="New">New</option>
+                    <option value="Used">Used</option>
+                </select>
+
+                <select id="city-filter">
+                    <option value="">All Cities</option>
+                </select>
+
+                <input
+                    type="number"
+                    id="price-filter"
+                    placeholder="Maximum price (PKR)"
+                    min="0"
+                >
+
+                <div class="search-actions">
+                    <button type="button" id="search-btn">Search Cars</button>
+                    <button type="button" id="reset-btn" class="reset-btn">Reset</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIVE STATS -->
+    <section class="stats-section">
+
+        <div class="stats-grid reveal-group" id="stats-grid">
+
+            <div class="stat-card" style="--n:0">
+                <span class="stat-number" data-stat="cars">0</span>
+                <span class="stat-label">Cars listed</span>
+            </div>
+
+            <div class="stat-card" style="--n:1">
+                <span class="stat-number" data-stat="cities">0</span>
+                <span class="stat-label">Cities covered</span>
+            </div>
+
+            <div class="stat-card" style="--n:2">
+                <span class="stat-number" data-stat="brands">0</span>
+                <span class="stat-label">Brands available</span>
+            </div>
+
+            <div class="stat-card" style="--n:3">
+                <span class="stat-number" data-stat="members">0</span>
+                <span class="stat-label">Registered members</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BROWSE BY BRAND -->
+    <section class="brands-section" id="brands-section" hidden>
+
+        <div class="section-heading reveal">
+            <div>
+                <p class="section-subtitle">SHOP BY MAKE</p>
+                <h2>Browse by Brand</h2>
+            </div>
+            <p>Jump straight to the brand you love.</p>
+        </div>
+
+        <div class="brand-grid reveal-group" id="brand-grid"></div>
+
+    </section>
+
+
+    <!-- FEATURED CARS -->
+    <section class="featured-section" id="featured">
+
+        <div class="section-heading reveal">
+
+            <div>
+                <p class="section-subtitle">EXPLORE OUR COLLECTION</p>
+                <h2>Available Cars</h2>
+            </div>
+
+            <p>Find your next car from our latest listings.</p>
+
+        </div>
+
+        <div class="results-bar">
+
+            <p id="results-info" class="results-info" aria-live="polite"></p>
+
+            <label class="sort-wrap">
+                Sort by
+                <select id="sort-filter" class="sort-select">
+                    <option value="newest">Newest listed</option>
+                    <option value="price_asc">Price: Low to High</option>
+                    <option value="price_desc">Price: High to Low</option>
+                    <option value="year_desc">Year: Newest first</option>
+                    <option value="year_asc">Year: Oldest first</option>
+                    <option value="mileage_asc">Mileage: Lowest first</option>
+                </select>
+            </label>
+
+        </div>
+
+        <!-- JavaScript loads cars from SQLite here -->
+        <div class="car-grid"></div>
+
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section" id="how-it-works">
+
+        <div class="section-heading reveal">
+            <p class="section-subtitle">SIMPLE AND CONVENIENT</p>
+            <h2>How AutoVault Works</h2>
+        </div>
+
+        <div class="how-grid reveal-group">
+
+            <div class="how-card" style="--n:0">
+                <span class="how-number">01</span>
+                <h3>Browse Cars</h3>
+                <p>
+                    Explore a wide range of new and used cars
+                    listed by sellers across Pakistan.
+                </p>
+            </div>
+
+            <div class="how-card" style="--n:1">
+                <span class="how-number">02</span>
+                <h3>Find Your Match</h3>
+                <p>
+                    Compare prices, specifications and
+                    details to find the right vehicle.
+                </p>
+            </div>
+
+            <div class="how-card" style="--n:2">
+                <span class="how-number">03</span>
+                <h3>Contact Seller</h3>
+                <p>
+                    Connect with the seller and take the
+                    next step towards your new car.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SELL BANNER -->
+    <section class="cta-section">
+
+        <div class="cta-box reveal">
+            <div>
+                <h2>Ready to sell your car?</h2>
+                <p>List it on AutoVault and reach buyers across Pakistan.</p>
+            </div>
+            <a href="#" class="cta-btn">Sell Your Car</a>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <div class="logo">Auto<span>Vault</span></div>
+                <p>
+                    Your destination for buying and selling
+                    cars across Pakistan.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#featured">Browse Cars</a>
+                <a href="#how-it-works">How It Works</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 AutoVault. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>
